@@ -1,46 +1,55 @@
-# Network Traffic Analysis
+# Network Traffic Analysis 🌐
 
-## Overview
+## 📌 Overview
 
-A practical networking and cybersecurity project using Wireshark
-and tcpdump to capture and analyze network traffic.
+A practical networking and cybersecurity project involving the capture and analysis of network traffic using Wireshark and tcpdump.
 
-## Objectives
+## 🎯 Objectives
 
 - Capture network traffic
-- Analyze protocols
+- Analyze network protocols
 - Understand TCP/IP communication
 - Practice packet analysis
 - Develop network troubleshooting skills
+- Strengthen cybersecurity monitoring skills
 
-## Technologies
+## 🛠️ Technologies & Tools
 
 - Wireshark
 - tcpdump
-- Linux/Kali Linux
+- Linux / Kali Linux
 - TCP/IP
+- Network protocols
 
-## What I Did
+## 🔍 What I Did
 
-I captured network traffic and analyzed protocols, source and
-destination information, ports and packet details.
+I captured and analyzed network traffic using Wireshark and tcpdump.
 
-## Challenge
+I examined network protocols, source and destination information, ports and packet details to understand the communication taking place.
 
-The main challenge was interpreting large amounts of captured
-traffic and identifying the most relevant packets.
+## ⚠️ Challenges Encountered
 
-## Solution
+One challenge was interpreting large amounts of captured traffic and identifying the packets and protocols most relevant to the analysis.
 
-I used Wireshark filters and protocol analysis to isolate
-relevant traffic and investigate individual packets.
+## 🔧 How I Solved the Challenges
 
-## Lessons Learned
+I used Wireshark filters and protocol analysis to narrow down the traffic and investigate specific packets and protocols.
 
-This project strengthened my practical understanding of
-network traffic analysis, troubleshooting and cybersecurity.
+## 📚 Key Lessons Learned
 
-## Evidence
+- Network traffic analysis
+- TCP/IP
+- Network protocols
+- Packet analysis
+- Network troubleshooting
+- Cybersecurity monitoring
 
-Screenshots of the practical analysis are included in this
-repository.
+## 📸 Project Evidence
+
+Screenshots of the practical network analysis are included in this repository.
+
+## 👨‍💻 Author
+
+**Tonny Wekesa Bikokwa**
+
+ICT Professional | Infrastructure | Systems Administration | Networking | Cybersecurity
